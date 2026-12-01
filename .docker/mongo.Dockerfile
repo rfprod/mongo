@@ -1,4 +1,4 @@
-FROM mongo:8.3.17-noble
+FROM mongo:9.0.2-noble
 # Set environment variables:
 # - debian frontend noninteractive due to there's no UI;
 # - mogo credentials.
