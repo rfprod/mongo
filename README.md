@@ -2,7 +2,14 @@
 
 MongoDB docker container image with automation utilities.
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0.3+-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Git](https://img.shields.io/badge/git-2.43.0+-F1502F?logo=git&logoColor=orange)](https://git-scm.com/)
+[![Bash](https://img.shields.io/badge/Bash-5.2.21+-121011?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+
 [![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Workflows
 
