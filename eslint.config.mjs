@@ -1,7 +1,7 @@
 import js from '@eslint/js';
-import globals from 'globals';
 import rxjs from '@smarttools/eslint-plugin-rxjs';
 import stylistic from '@stylistic/eslint-plugin';
+import { defineConfig } from 'eslint/config';
 import eslintConfigPrettier from 'eslint-config-prettier';
 import eslintComments from 'eslint-plugin-eslint-comments';
 import jsonc from 'eslint-plugin-jsonc';
@@ -9,7 +9,7 @@ import prettier from 'eslint-plugin-prettier';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import unicorn from 'eslint-plugin-unicorn';
-import { defineConfig } from 'eslint/config';
+import globals from 'globals';
 import { dirname } from 'path';
 import { join } from 'path/posix';
 import tsEslint from 'typescript-eslint';
@@ -204,6 +204,15 @@ const stylisticRules = {
   '@stylistic/lines-between-class-members': ['error', 'always', { exceptAfterOverload: true }],
   '@stylistic/quotes': ['error', 'single', { avoidEscape: true, allowTemplateLiterals: 'always' }],
   '@stylistic/quote-props': ['error', 'as-needed'],
+  '@stylistic/list-style': [
+    'error',
+    {
+      overrides: {
+        CallExpression: 'off',
+        NewExpression: 'off',
+      },
+    },
+  ],
 };
 
 export const jsonConfig = {

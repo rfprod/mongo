@@ -60,8 +60,8 @@ const createCollectionOne = (
           ).pipe(
             concatMap(result =>
               combineLatest([
-                from(result.createIndex({ name: 1 }, { name: firstIndex })),
-                from(result.createIndex({ date: 1 }, { name: secondIndex })),
+                from(result.createIndex({ name: 1 }, { name: firstIndex }, {})),
+                from(result.createIndex({ date: 1 }, { name: secondIndex }, {})),
               ]),
             ),
             operators.processStreamError(),
@@ -94,8 +94,8 @@ const createCollectionTwo = (
           ).pipe(
             concatMap(result =>
               combineLatest([
-                from(result.createIndex({ name: 1 }, { name: firstIndex })),
-                from(result.createIndex({ date: 1 }, { name: secondIndex })),
+                from(result.createIndex({ name: 1 }, { name: firstIndex }, {})),
+                from(result.createIndex({ date: 1 }, { name: secondIndex }, {})),
               ]),
             ),
             operators.processStreamError(),
